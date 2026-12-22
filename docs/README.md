@@ -17,6 +17,7 @@ Welcome to the LiFx **ClientAutoloader** documentation. The ClientAutoloader is 
 | [API Reference](api-reference.md) | Every public `LiFx::` client function and global variable |
 | [Built-in Features](features.md) | Autojoin, F2 knowledge base browser, version overlay, CRC/SHA-256 file verification |
 | [Jettison JSON](jettison-json.md) | The bundled JSON parse/serialize library |
+| [Carried-object images](carry-images.md) | Why mods that add movable object types must ship `carryImages.cs`, and the tool that generates it |
 
 ## Related resources
 
